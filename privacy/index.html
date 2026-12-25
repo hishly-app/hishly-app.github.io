@@ -18,13 +18,14 @@
   </header>
   <main>
     <h1>Privacy policy</h1>
-    <p class="date">Last updated: December 24, 2026</p>
+    <p class="date">Last updated: December 25, 2026</p>
     <p>This policy explains what data the Hishly app stores, why, and how to delete it. Hishly is made by Artyom Samvelyan. Contact: <a href="mailto:hishly.app@gmail.com">hishly.app@gmail.com</a>.</p>
     <h2>What we store</h2>
     <ul>
       <li><b>Account.</b> When you sign in with Google, we receive your email address, name, a link to your profile picture and your Google account identifier. We do not receive your Google password.</li>
-      <li><b>Your learning data.</b> Sets, words, translations, examples, your own sentences and associations, your answers (what you chose or typed, whether you used a hint, how long it took, the time and time zone), and learning settings.</li>
-      <li><b>Technical data.</b> A random identifier of the app on your phone: it lets us know which phone questions should come to. While you are signed in, the server keeps the IP address and the type of device you signed in from. Our server provider also keeps technical logs, which may include the IP address and the time of a request.</li>
+      <li><b>Your learning data.</b> Sets, words, translations, examples, your own sentences and associations, your answers (what you chose or typed, whether you used a hint, how long it took, the time and time zone), learning settings and your decision about filling in words with AI.</li>
+      <li><b>Technical data.</b> A random identifier of the app on your phone: it lets us know which phone questions should come to. While you are signed in, the server keeps the IP address and the type of device you signed in from. Our server provider also keeps technical logs, which may include the IP address and the time of a request. If you fill in words with AI, the server keeps the date when you last looked up a new word and the number of such requests on that day. The words themselves are not in this counter.</li>
+      <li><b>Shared dictionary.</b> Words filled in by AI are kept, with their translation and example, in a dictionary shared by everyone. We do not record there who asked for a word.</li>
     </ul>
     <p>The app has no ads, no analytics and no trackers. We do not ask for your location, contacts, photos or microphone.</p>
     <h2>Why we need it</h2>
@@ -32,25 +33,29 @@
       <li>to sign you in;</li>
       <li>to choose which word to ask and when;</li>
       <li>to keep a copy of your words and bring them back on another phone;</li>
+      <li>to fill in the translation, example and transcription, if you have allowed it;</li>
       <li>to keep the service working and protected.</li>
     </ul>
     <p>We do not use your email for newsletters, and we do not sell your data.</p>
     <h2>Where it is kept and who receives it</h2>
     <ul>
       <li><b>Your phone.</b> The app works from the data on the phone. If you back up your phone to iCloud or Google, that backup may include the app’s data; it is governed by Apple’s or Google’s rules.</li>
-      <li><b>Supabase</b> stores accounts and copies of words for us. The database is in Frankfurt, Germany. Some technical data may be processed in other countries.</li>
+      <li><b>Supabase</b> stores accounts and copies of words for us. The database is in Frankfurt, Germany. Words to be filled in and some technical data may be processed in other countries.</li>
+      <li><b>Anthropic</b> finds the translation with AI, only if you have allowed it. We send it only the word itself, without your name, email, account identifier or answers. The word is usually kept there for up to 30 days and is not used to train AI. If Anthropic’s automated check finds that a request breaks the rules, the request may be kept for up to 2 years and the score of the check for up to 7 years. Data is kept longer if the law or the fight against violations requires it. The data may be processed outside the European Union. Read more <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">on Anthropic’s website</a>.</li>
       <li><b>Google</b> handles the sign-in. We use what Google sends us only to sign you in and keep your account.</li>
       <li><b>GitHub</b> hosts this website and may log visitors’ IP addresses. Its servers also make a daily backup of our database and keep it encrypted for up to 28 days. These servers may be outside the European Union.</li>
     </ul>
     <p>Data travels over an encrypted connection. Other users cannot see your data. The developer can open it only to keep the service working and to answer your requests. Companies that process data for us must protect it at least as well as this policy describes. We may disclose data if the law requires it.</p>
     <h2>How long we keep it</h2>
-    <p>We keep your data while you have an account. When you delete the account, the data is deleted from our working database at once. If a backup was made earlier, it is erased within 30 days. For about 30 days we also keep the random ID of the deleted account, without your name or email, so that the account does not come back if we restore the database from a backup. Our provider’s technical logs are deleted on the provider’s own schedule.</p>
+    <p>We keep your data while you have an account. When you delete the account, the data is deleted from our working database at once. If a backup was made earlier, it is erased within 30 days. For about 30 days we also keep the random ID of the deleted account, without your name or email, so that the account does not come back if we restore the database from a backup. Words in the shared dictionary stay after the account is deleted: it does not record who asked for them. Our provider’s technical logs are deleted on the provider’s own schedule.</p>
     <h2>How to delete or get your data</h2>
     <p>You can delete the account in the app: Settings → Account → Delete account. If you no longer have the app, see <a href="../delete-account/">how to delete your account</a>.</p>
+    <p>You can turn off filling in with AI at any moment: Settings → Data → Fill in translations with AI. After that new words are not sent, and what has already been filled in stays with you.</p>
     <p>By deleting the account you also withdraw your consent to the use of your data. You can separately remove Hishly’s access in the settings of your Google account.</p>
     <p>You can also ask us for a copy of your data, a correction or an explanation: <a href="mailto:hishly.app@gmail.com">hishly.app@gmail.com</a>. We answer within 30 days. If you live in the European Union, you may also complain to your data protection authority.</p>
     <h2>Children</h2>
     <p>Hishly is not meant for children under 13. If you believe a child has created an account, write to us and we will delete it.</p>
+    <p>From the age of 13 you can also use filling in with AI. It is AI that answers there, not a person, and it receives only the word. If you are under 16, use Hishly with your parents’ permission.</p>
     <h2>Changes</h2>
     <p>If the policy changes, we will update this page and its date. We will tell you about important changes in the app.</p>
   </main>
